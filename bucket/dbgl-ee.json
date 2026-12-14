@@ -1,0 +1,37 @@
+{
+    "version": "0.101-alpha56",
+    "description": "DBGL Extended Edition: a front end for DOSBox, DOSBox Staging, DOSBox-X and ScummVM (unofficial continuation of DBGL by Ronald Blankendaal)",
+    "homepage": "https://github.com/mrmercy82/dbgl-extended-edition",
+    "license": "GPL-2.0-or-later",
+    "notes": [
+        "Profiles, settings and games are kept in %LOCALAPPDATA%\\DBGL, not in the folder of Scoop.",
+        "Update with: scoop update dbgl-ee"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/mrmercy82/dbgl-extended-edition/releases/download/v0.101-alpha56/DBGL-Extended-Edition-0.101alpha56-windows.zip",
+            "hash": "d1b51a4e9d4d7795ffad4fddbc65b8bdac574e53050044097b07464ef01aadcb"
+        }
+    },
+    "pre_install": "Set-Content -Path \"$dir\\launch.l4j.ini\" -Value '-Ddbgl.data.localappdata=true', '-Ddbgl.packagemanager=scoop' -Encoding Ascii",
+    "shortcuts": [
+        [
+            "launch.exe",
+            "DBGL Extended Edition"
+        ]
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/mrmercy82/dbgl-extended-edition/releases",
+        "regex": "\"tag_name\":\\s*\"v(?<version>(?<major>[\\d.]+)-(?<pre>[a-z]+\\d+))\""
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/mrmercy82/dbgl-extended-edition/releases/download/v$version/DBGL-Extended-Edition-$matchMajor$matchPre-windows.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
