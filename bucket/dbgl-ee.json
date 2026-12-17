@@ -1,5 +1,5 @@
 {
-    "version": "0.101-alpha56",
+    "version": "0.101-alpha57",
     "description": "DBGL Extended Edition: a front end for DOSBox, DOSBox Staging, DOSBox-X and ScummVM (unofficial continuation of DBGL by Ronald Blankendaal)",
     "homepage": "https://github.com/mrmercy82/dbgl-extended-edition",
     "license": "GPL-2.0-or-later",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mrmercy82/dbgl-extended-edition/releases/download/v0.101-alpha56/DBGL-Extended-Edition-0.101alpha56-windows.zip",
-            "hash": "d1b51a4e9d4d7795ffad4fddbc65b8bdac574e53050044097b07464ef01aadcb"
+            "url": "https://github.com/mrmercy82/dbgl-extended-edition/releases/download/v0.101-alpha57/DBGL-Extended-Edition-0.101alpha57-windows.zip",
+            "hash": "e0020264d79e4ae640083a4b886773985d8de8d71ff9f4ec4e49ed82d31dfbd4"
         }
     },
     "pre_install": "Set-Content -Path \"$dir\\launch.l4j.ini\" -Value '-Ddbgl.data.localappdata=true', '-Ddbgl.packagemanager=scoop' -Encoding Ascii",
